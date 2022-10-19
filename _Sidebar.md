@@ -14,6 +14,8 @@
 
 [Requisitos de Interface](Requisitos_de_Interface)
 
+[Endpoints](Endpoints)
+
 [Banco de Dados](Banco_de_Dados)
 
 [Metodologia Scrum](Scrum)
