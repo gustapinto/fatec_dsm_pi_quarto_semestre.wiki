@@ -1,6 +1,6 @@
 A API possui os seguintes endpoints para consumo e produção de dados, usando como url base `https://termostato.programame.dev`:
 
-# Arduinos
+# Arduínos
 
 Os endpoints que atuam sobre a criação e listagem de placas (sensores) no banco de dados:
 
