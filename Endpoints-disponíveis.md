@@ -8,7 +8,8 @@ Os endpoints que atuam sobre a criação e listagem de placas (sensores) no banc
 - `POST /api/arduino`: Salva uma nova placa arduino no banco de dados. Corpo da requisição:
   ```json
   {
-    "code": "<Código da placa>"
+    "code": <Código da placa>,
+    "name": "<Nome da placa>"
   }
   ```
 
