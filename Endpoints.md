@@ -27,3 +27,13 @@ Os endpoints que atuam sobre a criação e listagem de registros de temperatura 
     "arduinoCode": <Código da placa>
   }
   ```
+
+# Respostas
+
+A API retorna respostas JSON, seguindo um formato padrão em todos os seus endpoints, com resultados válidos sendo representados como `Array<object>` e resultados errados ou vazios sendo retornados como `null`, seguindo o modelo de resposta:
+```json
+{
+  "result": Array|null
+  "message": "",
+}
+```
