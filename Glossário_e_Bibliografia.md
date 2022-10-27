@@ -1,5 +1,8 @@
 # Glossário
 
+- NR-17 : Norma regulamentadora para a consolidação das leis do trabalho que estabelece parâmetros para a adaptação das condições de trabalho às características psicofisiológicas dos trabalhadores.
+
+- 
 
 # Referências
 
