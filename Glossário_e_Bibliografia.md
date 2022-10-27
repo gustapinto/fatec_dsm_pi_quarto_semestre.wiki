@@ -4,7 +4,7 @@
 
 - API : API significa Application Programming Interface (Interface de Programação de Aplicação) e é um mecanismo onde dois componentes de software se comunicam usando um conjunto de definições e protocolos.
 
-- Impressora 3D : É uma máquina que permite a criação de um objeto físico com rapidez e muita precisão à partir de um modelo digital tridimensional, que será enviado à impressora 3D com suas dimensões e detalhes de textura, será dividido em várias camadas de impressão e produzido uma a uma até que esteja completo o modelo que antes era digital e agora também é físico.
+- Impressora 3D : É uma máquina que permite a criação de um objeto físico com rapidez e muita precisão à partir de um modelo digital tridimensional, que será enviado à impressora 3D com suas dimensões e detalhes de textura, será dividido em várias camadas de impressão e produzido uma a uma até que esteja completo o modelo que antes era digital.
 
 # Referências
 
