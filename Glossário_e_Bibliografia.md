@@ -14,14 +14,14 @@
 
 - Design:
 
- Ícones de temperatura, umidade e situações climáticas - Macrovector: 
+  Ícones de temperatura, umidade e situações climáticas - Macrovector: 
    - https://www.freepik.com/free-vector/weather-icons-flat-set_3815822.htm;
 
- Ilustrações de equipamentos - Macrovector: 
+  Ilustrações de equipamentos - Macrovector: 
    - https://www.freepik.com/free-vector/graphic-design-set_4324810.htm;
 
- Weather icons collection - bamdewanto: 
+  Weather icons collection - bamdewanto: 
    - https://www.freepik.com/free-vector/weather-icons-collection_1044316.htm;
 
- Foto profissional impressora 3D - Kuba Grzybek: 
+  Foto profissional impressora 3D - Kuba Grzybek: 
    - https://www.pexels.com/pt-br/foto/acao-atividade-movimento-borrao-4485456/;
