@@ -2,7 +2,9 @@
 
 - NR-17 : Norma regulamentadora para a consolidação das leis do trabalho que estabelece parâmetros para a adaptação das condições de trabalho às características psicofisiológicas dos trabalhadores.
 
-- 
+- API : API significa Application Programming Interface (Interface de Programação de Aplicação) e é um mecanismo onde dois componentes de software se comunicam usando um conjunto de definições e protocolos.
+
+- Impressora 3D : É uma máquina que permite a criação de um objeto físico com rapidez e muita precisão à partir de um modelo digital tridimensional, que será enviado à impressora 3D com suas dimensões e detalhes de textura, será dividido em várias camadas de impressão e produzido uma a uma até que esteja completo o modelo que antes era digital e agora também é físico.
 
 # Referências
 
@@ -25,3 +27,14 @@
 
   Foto profissional impressora 3D - Kuba Grzybek: 
    - https://www.pexels.com/pt-br/foto/acao-atividade-movimento-borrao-4485456/;
+
+- Glossário:
+
+  NR-17: 
+   - https://www.gov.br/trabalho-e-previdencia/pt-br/composicao/orgaos-especificos/secretaria-de-trabalho/inspecao/seguranca-e-saude-no-trabalho/ctpp-nrs/norma-regulamentadora-no-17-nr-17 ;
+
+  API: 
+   - https://aws.amazon.com/pt/what-is/api/ ;
+
+  Impressora 3D:
+   - https://tecnoblog.net/responde/como-funciona-impressora-3d/ .
