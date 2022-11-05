@@ -1,4 +1,4 @@
-[Início](Home)  
+[Home](Home)  
 
 #### Documentação de Requisitos  
 
