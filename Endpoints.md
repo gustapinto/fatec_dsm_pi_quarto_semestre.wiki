@@ -2,9 +2,12 @@ A API possui os seguintes endpoints para consumo e produção de dados, usando c
 
 # Requisições
 
+A API se utiliza dos seguintes endpoint para obter ou criar registros no banco de dados, com esses sendo protegidos por meio de autorização por Token JWT
+
 ## Autenticação
 
-Os enpoints que atuam sobre a autenticação de usuários na API:
+Os endpoints que atuam sobre a autenticação de usuários na API:
+
 - `POST /api/auth`: Autentica o usuário a partir do código de arduino passado e retorna um token JWT:
   - Body:
     ```json
