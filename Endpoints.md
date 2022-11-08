@@ -2,7 +2,17 @@ A API possui os seguintes endpoints para consumo e produção de dados, usando c
 
 # Requisições
 
-## Arduínos
+## Autenticação
+
+Os enpoints que atuam sobre a autenticação de usuários na API:
+- `POST /api/auth`: Autentica o usuário a partir do código de arduino passado e retorna um token JWT:
+  ```json
+  {
+    "arduinoCode": 123456
+  }
+  ```
+
+## Arduínos (Requer autenticação)
 
 Os endpoints que atuam sobre a criação e listagem de placas (sensores) no banco de dados:
 
@@ -10,23 +20,23 @@ Os endpoints que atuam sobre a criação e listagem de placas (sensores) no banc
 - `POST /api/arduino`: Salva uma nova placa arduino no banco de dados. Corpo da requisição:
   ```json
   {
-    "code": <Código da placa>,
-    "name": "<Nome da placa>"
+    "code":123456,
+    "name": "Impressora"
   }
   ```
 
-## Registros de temperatura e umidade
+## Registros de temperatura e umidade (Requer autenticação)
 
 Os endpoints que atuam sobre a criação e listagem de registros de temperatura e umidade no banco de dados:
 
-- `GET /api/record?arduinos=<Código da placa>`: Lista todos os registros de temperatura e umidade para os códigos de placas passados
-- `GET /api/record/recent?arduinos=<Código da placa>&minutes=<Minutos | opcional>`: Lista os registros de temperatura criados nos últimos minutos passados como parâmetro (padrão 5) e umidade para os códigos de placas passados
+- `GET /api/record?arduinos=123456`: Lista todos os registros de temperatura e umidade para os códigos de placas passados
+- `GET /api/record/recent?arduinos=123456&minutes=15`: Lista os registros de temperatura criados nos últimos minutos passados como parâmetro (padrão 5) e umidade para os códigos de placas passados
 - `POST /api/record`: Salva um novo registro de temperatura e umidade no banco de dados. Corpo da requisição:
   ```json
   {
-    "temperature": <Temperatura>,
-    "humidity": <Umidade>,
-    "arduinoCode": <Código da placa>
+    "temperature": 25.71,
+    "humidity": 76.45,
+    "arduinoCode": 123456
   }
   ```
 
