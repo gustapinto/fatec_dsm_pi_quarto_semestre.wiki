@@ -6,6 +6,10 @@
 
 - Impressora 3D : É uma máquina que permite a criação de um objeto físico com rapidez e muita precisão à partir de um modelo digital tridimensional, que será enviado à impressora 3D com suas dimensões e detalhes de textura, será dividido em várias camadas de impressão e produzido uma a uma até que esteja completo o modelo que antes era digital.
 
+- JWT : *Json Web Token* é um padrão para a criação e validação de tokens digitais usados para realizar a autorização de usuários e artoca de informações usando um objeto `JSON` codificado
+
+- JSON: *JavaScript Object Notation* é um formato aberto de compartilhamento de informações utilizando a sintaxe de objetos da linguagem JavaScript
+
 # Referências
 
 - Introdução: 
@@ -37,4 +41,11 @@
    - https://aws.amazon.com/pt/what-is/api/ ;
 
   Impressora 3D:
-   - https://tecnoblog.net/responde/como-funciona-impressora-3d/ .
+   - https://tecnoblog.net/responde/como-funciona-impressora-3d/ ;
+
+  JWT:
+   - https://jwt.io/ ;
+   - https://pt.wikipedia.org/wiki/JSON_Web_Token ;
+
+  JSON:
+   - https://pt.wikipedia.org/wiki/JSON .
