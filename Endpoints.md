@@ -1,12 +1,12 @@
-Nossa API possui os seguintes endpoints para consumo e produção de dados, usando como url base `https://termostato.programame.dev`:
+ A API que criamos utilizando como url base `https://termostato.programame.dev`, possui os seguintes endpoints para consumo e produção de dados:
 
 # Requisições
 
-A API utiliza os seguintes endpoints para obter ou criar registros no banco de dados, sendo eles protegidos pela autorização por token JWT
+ A API utiliza os seguintes endpoints para obter ou criar registros no banco de dados, sendo eles protegidos pela autorização por token JWT
 
 ## Autenticação
 
-Os endpoints que atuam sobre a autenticação de usuários na API da seguinte forma:
+ Os endpoints atuam sobre a autenticação de usuários na API da seguinte forma:
 
 - `POST /api/auth`: Autentica o usuário a partir do código de arduino passado e retorna um token JWT:
   - Body:
@@ -18,7 +18,7 @@ Os endpoints que atuam sobre a autenticação de usuários na API da seguinte fo
 
 ## Arduínos
 
-Os endpoints que atuam sobre a criação e listagem de placas (sensores) no banco de dados, são estruturados da seguinte maneira:
+ Os endpoints que atuam sobre a criação e listagem de placas (sensores) no banco de dados, são estruturados da seguinte maneira:
 
 - `GET /api/arduino`: Lista todas as placas arduino salvas no banco de dados
   - Headers:
@@ -40,7 +40,7 @@ Os endpoints que atuam sobre a criação e listagem de placas (sensores) no banc
 
 ## Registros de temperatura e umidade
 
-Os endpoints que atuam sobre a criação e listagem de registros de temperatura e umidade no banco de dados possuem essa estrutura:
+ Os endpoints que atuam sobre a criação e listagem de registros de temperatura e umidade no banco de dados possuem essa estrutura:
 
 - `GET /api/record`: Lista todos os registros de temperatura e umidade para os códigos de placas passados
   - Headers:
@@ -77,7 +77,7 @@ Os endpoints que atuam sobre a criação e listagem de registros de temperatura 
 
 # Respostas
 
-A API retorna respostas JSON, seguindo um formato padrão em todos os seus endpoints, com resultados válidos sendo representados como `Array<object>` e resultados errados ou vazios sendo retornados como `null`, seguindo o modelo de resposta:
+ A API retorna respostas JSON, seguindo um formato padrão em todos os seus endpoints, com resultados válidos sendo representados como `Array<object>` e resultados errados ou vazios sendo retornados como `null`, seguindo o modelo de resposta:
 ```json
 {
   "result": Array|null
