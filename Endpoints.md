@@ -8,7 +8,7 @@
 
  Os endpoints atuam sobre a autenticação de usuários na API da seguinte forma:
 
-- `POST /api/auth`: Autentica o usuário a partir do código de arduino passado e retorna um token JWT:
+- `POST /api/auth`: Autentica o usuário à partir do código de arduino fornecido e retorna um token JWT:
   - Body:
     ```json
     {
@@ -20,7 +20,7 @@
 
  Os endpoints que atuam sobre a criação e listagem de placas (sensores) no banco de dados, são estruturados da seguinte maneira:
 
-- `GET /api/arduino`: Lista todas as placas arduino salvas no banco de dados
+- `GET /api/arduino`: Lista todas as placas arduino salvas no banco de dados.
   - Headers:
     ```
     Authorization: <Token JWT>
@@ -42,7 +42,7 @@
 
  Os endpoints que atuam sobre a criação e listagem de registros de temperatura e umidade no banco de dados possuem essa estrutura:
 
-- `GET /api/record`: Lista todos os registros de temperatura e umidade para os códigos de placas passados
+- `GET /api/record`: Lista todos os registros de temperatura e umidade para os códigos de placas passados.
   - Headers:
     ```
     Authorization: <Token JWT>
@@ -51,7 +51,7 @@
     ```
     arduinos: <Id da placa>
     ```
-- `GET /api/record/recent`: Lista os registros de temperatura criados nos últimos minutos passados como parâmetro (padrão 5) e umidade para os códigos de placas passados
+- `GET /api/record/recent`: Lista os registros de temperatura criados nos últimos minutos passados como parâmetro (padrão 5) e umidade para os códigos de placas passados.
   - Headers:
     ```
     Authorization: <Token JWT>
