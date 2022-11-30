@@ -17,7 +17,7 @@ Os requesitos funcionais do projeto ditam como seus componentes (API, Arduino e 
 </p>
 
 
-## Infraestrutura
+## Comunicação entre serviços
 
 <p align="center">
 <img src="https://github.com/gustapinto/fatec_dsm_pi_quarto_semestre/blob/main/api/docs/diagramas/infraestrutura_do_ambiente_de_produ%C3%A7%C3%A3o.png" width="65%">
