@@ -2,7 +2,6 @@
 
 Os requesitos funcionais do projeto ditam como seus componentes (API, Arduino e Mobile) são orquestrados e como se comportam em conjunto, podendo ser definidos pelos seguintes diagramas:
 
-
 ## Casos de uso
 
 <p align="center">
@@ -14,6 +13,12 @@ Os requesitos funcionais do projeto ditam como seus componentes (API, Arduino e 
 
 <p align="center">
 <img src="https://github.com/gustapinto/fatec_dsm_pi_quarto_semestre/blob/main/api/docs/diagramas/Componentes%20de%20arquitetura.drawio.png">
+</p>
+
+### Arquitetura Limpa (Clean Architecture)
+
+<p align="center">
+<img src="https://github.com/gustapinto/fatec_dsm_pi_quarto_semestre/blob/main/CleanArchitecture.jpg">
 </p>
 
 
