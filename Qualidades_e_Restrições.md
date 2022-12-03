@@ -9,3 +9,4 @@
 
 - O sistema de visualização de dados funciona apenas em smartphones Android;
 - O sensor se conecta unicamente com o nosso aplicativo, não possuindo integrações externas.
+- O sistema funciona apenas se o usuário possuir acesso à internet.
