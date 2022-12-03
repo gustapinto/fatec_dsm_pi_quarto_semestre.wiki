@@ -12,7 +12,9 @@
 
 - URL: Padronização de representação de documentos, mídia e serviços de rede na internet, capaz de fornecê-los um endereço único.
 
-- Endpoint: É qualquer dispositivo conectado à uma rede privada ou corporativa, que transmite e recebe dados e informações. 
+- Endpoint: É qualquer dispositivo conectado à uma rede privada ou corporativa, que transmite e recebe dados e informações.
+
+- Android ID: É um código único para cada smartphone com sistema operacional Android, ele funciona como um identificador do dispositivo.
 
 # Referências
 
@@ -59,3 +61,6 @@
 
   Endpoint:
    - https://tecnoblog.net/responde/o-que-e-um-endpoint-em-ti/ .
+
+  Android Id:
+  - https://developer.android.com/training/articles/user-data-ids?hl=pt-br 
