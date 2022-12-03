@@ -57,6 +57,36 @@
     Authorization: <Token JWT>
     ```
 
+## Conexões
+
+Os endpoints que atuam sobre a criação e listagem de conexões entre os sensores (Arduinos) e os dispositivos mobile são:
+
+- `GET /api/connections/<Android Id>`: Lista todos os arduinos conectados ao dispositivo mobile.
+
+- `GET /api/connections/check/<Android ID>`: Verifica se o dispositivo mobile possui alguma conexão já criada.
+
+- `POST /api/connections`: Cria uma nova conexão entre o dispositivo mobile e o arduinos passados. Corpo da requisição:
+  - Body:
+    ```
+    {
+      "androidId": <Android ID do mobile>,
+      "arduinoCode": 123456
+    }
+    ```
+
+- `DELETE /api/connections`: Deleta uma conexão entre o dispositivo mobile e o arduino passado. Corpo da requisição:
+  - Headers:
+    ```
+    Authorization: <Token JWT>
+    ```
+  - Body:
+    ```
+    {
+      "androidId": <Android ID do mobile>,
+      "arduinoCode": 123456
+    }
+    ```
+
 ## Registros de temperatura e umidade
 
  Os endpoints que atuam sobre a criação e listagem de registros de temperatura e umidade no banco de dados possuem essa estrutura:
@@ -79,6 +109,15 @@
      ```
      arduinos: <Id da placa>
      minutes: <Minutos desde que o registro foi salvo | padrão 5>
+     ```
+- `GET /api/record/last`:Retorna o último registro de temperatura e umidade para os códigos de placas passados.
+  - Headers:
+    ```
+    Authorization: <Token JWT>
+    ```
+   - Query:
+     ```
+     arduinos: <Id da placa>
      ```
 - `POST /api/record`: Salva um novo registro de temperatura e umidade no banco de dados. Corpo da requisição:
   - Headers:
