@@ -1,6 +1,6 @@
 # Requisitos Funcionais
 
-Os requesitos funcionais do projeto ditam como seus componentes (API, Arduino e Mobile) são orquestrados e como se comportam em conjunto, podendo ser definidos pelos seguintes diagramas:
+Os requisitos funcionais ditam como os componentes (API, Arduino e Mobile) são orquestrados e como se comportam em conjunto, eles são definidos pelos seguintes diagramas:
 
 ## Casos de uso
 
