@@ -25,7 +25,7 @@
     ```
     Authorization: <Token JWT>
     ```
-- `POST /api/arduino`: Salva uma nova placa arduino no banco de dados. Corpo da requisição:
+- `POST /api/arduino`: Cria uma nova placa arduino no banco de dados. Corpo da requisição:
   - Headers:
     ```
     Authorization: <Token JWT>
@@ -36,6 +36,25 @@
       "code":123456,
       "name": "Impressora"
     }
+    ```
+
+- `PUT /api/arduino/<código arduino>`: Atualiza uma placa arduino a partir do código passado. Corpo da requisição:
+  - Headers:
+    ```
+    Authorization: <Token JWT>
+    ```
+  - Body:
+    ```json
+    {
+      "code":123456,
+      "name": "Impressora"
+    }
+    ```
+
+- `DELETE /api/arduino/<código arduino>`: Deleta o arduino a partir do código passado. Corpo da requisição:
+  - Headers:
+    ```
+    Authorization: <Token JWT>
     ```
 
 ## Registros de temperatura e umidade
