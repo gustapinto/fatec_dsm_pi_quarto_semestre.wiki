@@ -13,7 +13,7 @@ A logo de nosso produto foi desenvolvida pensando em um design clean e de fácil
 ## Telas  
 
 ### Inicial
-Na tela inicial temos uma breve explicação do aplicativo, da sincronização com o API e instalação do aparelho no ambiente desejado para monitoramento.
+Na tela inicial temos uma breve explicação do aplicativo, da sincronização com a API e instalação do aparelho no ambiente desejado para monitoramento.
 
 <p align="center">
   <img src="https://github.com/gustapinto/fatec_dsm_pi_quarto_semestre/blob/main/design/imagens/In%C3%ADcio.png" width="30%">
